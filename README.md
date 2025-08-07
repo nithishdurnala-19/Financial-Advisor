@@ -1,4 +1,4 @@
-# Kaasu - AI-Powered Family Financial Advisor & Planner
+# Nitish - AI-Powered Family Financial Advisor & Planner
 
 ## Problem Statement  
 Managing finances is a challenge for both individuals and families. Many people struggle with tracking expenses, setting budgets, and managing shared family finances. Existing solutions often:  
