@@ -1,0 +1,28 @@
+{
+  "transactions": [
+    {
+      "date": "05-04-2025",
+      "description": "NEXTBILLION TECHNOLOGY PRIVATE LIMIT",
+      "category": "NEFT Credit",
+      "debit": null,
+      "credit": 163.36,
+      "balance": 2246
+    },
+    {
+      "date": "25-04-2025",
+      "description": "Mohanraj A",
+      "category": "UPI Payment",
+      "debit": null,
+      "credit": 1,
+      "balance": 2247
+    },
+    {
+      "date": "30-04-2025",
+      "description": "GLOBAL REMITTANCE-OTHERS",
+      "category": "NEFT Credit",
+      "debit": null,
+      "credit": 846.41,
+      "balance": 3093.41
+    }
+  ]
+}
